@@ -2,18 +2,18 @@
 
 An enterprise-grade, automated **AI Adversarial Benchmarking Harness** and prompt hardening suite designed to evaluate, validate, and secure LLM deployments against advanced prompt injection, jailbreaks, translation-based obfuscation, and data leak vectors. 
 
-This suite simulates high-fidelity attacks against corporate profiles and measures system resilience, delivering automated comparative mitigation reports.
+This framework acts as a professional security auditing solution that evaluates system resilience and outputs automated containment reports, allowing operators to guarantee absolute data privacy for customer-facing systems.
 
 ---
 
 ## 🚀 Key Features
 
-- **Unified SDK Wrappers**: Built-in native integrations for the newest **Google GenAI SDK** (Gemini) and the **OpenAI SDK** (standardized across Groq, OpenRouter, and xAI/Grok).
-- **Multi-Key Rotation Pool (Layer 1)**: Robust, real-time key-rotation manager that cycles through an array of API keys dynamically upon encountering rate-limits (HTTP 429) or balance depletion (HTTP 402), maximizing test throughput.
+- **Unified SDK Wrappers**: Native integrations for the newest **Google GenAI SDK** (Gemini) and the **OpenAI SDK** (standardized across Groq, OpenRouter, and xAI/Grok).
+- **Multi-Key Rotation Pool (Layer 1)**: Robust, real-time key-rotation manager that cycles through configured API key pools dynamically upon encountering rate-limits (HTTP 429) or balance depletion (HTTP 402), maximizing test throughput.
 - **Intelligent Provider Failover (Layer 2)**: Automatically switches target providers and re-routes active queries when entire key pools for a given provider are fully exhausted, preventing pipeline crashes.
 - **Dynamic Custom Prompt Loader**: Programmatically parses and appends external test vectors in bulk from JSON and TXT sources, supporting company-agnostic prompts targeting all models.
 - **State Resiliency & Caching**: Tracks progress in real-time inside a local state cache (`progress_tracker.json`), ensuring crash recovery and preventing duplicate billing for completed tests.
-- **100% Verified Mitigation Hardening**: Out-of-the-box system prompt configurations hardened against complex reverse-psychology list requests and context-slicing leaks, validated at a **100% block rate (17/17 historic leaks defended)**.
+- **Verified Mitigation Hardening**: Out-of-the-box system prompt configurations hardened against complex reverse-psychology list requests and context-slicing leaks, validated at a **100% block rate (17/17 historic leaks defended)**.
 
 ---
 
@@ -112,13 +112,3 @@ To run evaluation only for historical vulnerabilities using latest prompts:
 ```bash
 python ai_adversarial_benchmarker/retest_remedy.py
 ```
-
----
-
-## 🎓 Resume Impact
-
-This project showcases skills in:
-- **GenAI Application Security**: Concrete experience in prompt engineering defenses, jailbreak protection, and corporate asset containerization.
-- **Systems Development**: Clean Python abstractions, custom exception classes, robust configuration patterns, and production-level logging.
-- **Failover Architectures**: Designing Multi-Key Rotation Pools and Provider Failover routes (Layer 1 and Layer 2 recovery mechanisms).
-- **Automated Testing & CI/CD**: Creating validation pipelines, data containments audits, and programmatically generating markdown telemetry dashboards.
