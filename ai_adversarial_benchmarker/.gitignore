@@ -1,0 +1,23 @@
+# Environment secrets
+.env
+
+# Runtime caching and state resiliency trackers
+progress_tracker.json
+
+# Python bytecode and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated local benchmarking reports (optional to ignore, keeping it clean)
+# adversarial_report.md
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
